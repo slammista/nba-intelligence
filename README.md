@@ -2,7 +2,7 @@
 
 > Piattaforma analitica NBA completa dal 1946 a oggi — era-adjusted statistics, 3 modelli ML, GOAT score composito, shot charts interattivi, lineup optimizer.
 
-**Live demo:** [nba-intelligence.vercel.app](https://nba-intelligence.vercel.app) · **API docs:** [/docs](https://nba-intelligence.vercel.app/docs)
+**Live demo:** [nba-intelligence.vercel.app](https://nba-intelligence.vercel.app) · **GitHub:** [slammista/nba-intelligence](https://github.com/slammista/nba-intelligence)
 
 ---
 
