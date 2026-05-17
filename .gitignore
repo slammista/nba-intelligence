@@ -1,0 +1,50 @@
+# Data — mai committati
+data/raw/
+data/processed/
+data/samples/
+
+# ML models
+ml/models/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Dati pesanti
+*.parquet
+*.joblib
+*.pkl
+*.log
+data/processed/shot_charts/
+
+# Node / Next.js
+node_modules/
+.next/
+frontend/.env.local
+frontend/out/
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Vercel
+.vercel/
