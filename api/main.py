@@ -304,7 +304,10 @@ def player_shot_chart(player_id: str, season: str = "2024-25"):
 
 @app.get("/api/players/{player_id}/similar")
 def player_similar(player_id: str, n: int = Query(10, le=20)):
-    from ml.similarity_engine import find_similar
+    try:
+        from ml.similarity_engine import find_similar
+    except ImportError:
+        raise HTTPException(503, "Similarity engine not available on this deployment — run ml pipeline locally first")
 
     df = _get_features()
     try:
@@ -500,7 +503,10 @@ def goat_sensitivity(
     features = _get_features()
     awards_df = _state.get("awards")
 
-    from ml.goat_scorer import compute_goat_scores
+    try:
+        from ml.goat_scorer import compute_goat_scores
+    except ImportError:
+        raise HTTPException(503, "GOAT scorer not available — run ml pipeline locally first")
     weights = {
         "peak": peak_weight,
         "sustained": sustained_weight,
@@ -544,7 +550,10 @@ def lineup_optimizer(
 
 @app.post("/api/predict/match", response_model=MatchPredictResponse)
 def predict_match(request: MatchPredictRequest):
-    from ml.match_predictor import predict, MODEL_PATH
+    try:
+        from ml.match_predictor import predict, MODEL_PATH
+    except ImportError:
+        raise HTTPException(503, "Match predictor not available on this deployment — run ml pipeline locally first")
 
     teams = _get_teams()
     if teams.empty:

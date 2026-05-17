@@ -4,20 +4,15 @@ pydantic==2.10.3
 python-dotenv==1.0.1
 httpx>=0.26,<0.28
 
-# Data
+# Data (serve parquet pre-calcolati)
 pandas==2.2.3
 pyarrow==18.1.0
-numpy>=1.26,<3.0
+numpy>=1.24,<3.0
 
-# ML runtime
-scikit-learn==1.5.2
-xgboost==2.1.3
-shap==0.46.0
-scipy==1.14.1
-joblib==1.4.2
+# Fuzzy matching per ricerca giocatori
 rapidfuzz==3.10.1
 
-# Supabase
+# Supabase (storage parquet e contratti real-time)
 supabase==2.10.0
 
 # CORS
