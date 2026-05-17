@@ -1,0 +1,9 @@
+# Dipendenze per scraper locali — NON necessarie su Vercel
+-r api/requirements.txt
+
+requests==2.32.3
+beautifulsoup4==4.12.3
+fake-useragent==1.5.1
+nba_api==1.5.2
+# nba_api richiede numpy<2.0.0, override qui per locale:
+numpy>=1.22.2,<2.0.0
